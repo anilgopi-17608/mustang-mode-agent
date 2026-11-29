@@ -1,29 +1,23 @@
 {
-  "last_run": "November 29, 2026 at 07:08 PM IST",
-  "last_run_iso": "2026-11-29T19:08:25.979295",
+  "last_run": "November 29, 2026 at 09:18 PM IST",
+  "last_run_iso": "2026-11-29T21:18:37.091289",
   "stats": {
-    "total_runs": 793,
-    "total_emails_scanned": 16124,
-    "total_jobs_matched": 13786,
-    "emails_scanned_7d": 550,
+    "total_runs": 794,
+    "total_emails_scanned": 16142,
+    "total_jobs_matched": 13804,
+    "emails_scanned_7d": 549,
     "jobs_matched_7d": 452,
-    "avg_match_score": 80,
-    "high_match_count": 280
+    "avg_match_score": 81,
+    "high_match_count": 279
   },
   "recent_sources": {
-    "linkedin": 4022,
-    "naukri": 202,
-    "indeed": 4230,
+    "linkedin": 4025,
+    "naukri": 203,
+    "indeed": 4235,
     "foundit": 0,
-    "direct": 5332
+    "direct": 5341
   },
   "history": [
-    {
-      "timestamp": "2026-11-22T20:19:10.050491",
-      "scanned": 19,
-      "matched": 18,
-      "high_match": 13
-    },
     {
       "timestamp": "2026-11-23T01:54:53.276047",
       "scanned": 9,
@@ -185,6 +179,12 @@
       "scanned": 17,
       "matched": 17,
       "high_match": 11
+    },
+    {
+      "timestamp": "2026-11-29T21:18:37.091289",
+      "scanned": 18,
+      "matched": 18,
+      "high_match": 12
     }
   ]
 }
