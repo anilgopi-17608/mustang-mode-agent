@@ -1,91 +1,91 @@
 {
-  "last_updated": "Sunday, November 29, 2026 at 02:43 PM IST",
-  "last_updated_iso": "2026-11-29T14:43:16.628517",
+  "last_updated": "Monday, November 30, 2026 at 03:55 PM IST",
+  "last_updated_iso": "2026-11-30T15:55:14.682303",
   "market": {
     "indices": [
       {
         "name": "Nifty 50",
-        "price": 25607.2,
-        "change": -277.2999999999993,
-        "change_pct": -1.0712974946396465,
-        "is_up": false
+        "price": 26150.55,
+        "change": 543.3499999999985,
+        "change_pct": 2.121864163204093,
+        "is_up": true
       },
       {
         "name": "Sensex",
-        "price": 83339.26,
-        "change": -989.3400000000111,
-        "change_pct": -1.1731962821628854,
-        "is_up": false
+        "price": 85021.02,
+        "change": 1681.7600000000093,
+        "change_pct": 2.017968482081566,
+        "is_up": true
       },
       {
         "name": "Bank Nifty",
-        "price": 63040.9,
-        "change": -494.40000000000146,
-        "change_pct": -0.778150099236175,
-        "is_up": false
+        "price": 64787.15,
+        "change": 1746.25,
+        "change_pct": 2.770027077659107,
+        "is_up": true
       }
     ],
     "gainers": [
       {
-        "name": "HDFC Bank",
-        "price": 857.25,
-        "change": -4.75,
-        "change_pct": -0.5510440835266821,
-        "is_up": false
+        "name": "ICICI Bank",
+        "price": 1685.1,
+        "change": 91.69999999999982,
+        "change_pct": 5.754989330990323,
+        "is_up": true
       },
       {
-        "name": "L&T",
-        "price": 4108.5,
-        "change": -23.600000000000364,
-        "change_pct": -0.5711381621935665,
-        "is_up": false
+        "name": "Bharti Airtel",
+        "price": 2146.3,
+        "change": 78.40000000000009,
+        "change_pct": 3.7912858455437926,
+        "is_up": true
       },
       {
         "name": "Sun Pharma",
-        "price": 1899.9,
-        "change": -15.799999999999955,
-        "change_pct": -0.8247637939134497,
-        "is_up": false
+        "price": 1970.0,
+        "change": 70.09999999999991,
+        "change_pct": 3.689667877256693,
+        "is_up": true
       }
     ],
     "losers": [
       {
-        "name": "Infosys",
-        "price": 1151.3,
-        "change": -31.700000000000045,
-        "change_pct": -2.679628064243453,
-        "is_up": false
-      },
-      {
-        "name": "TCS",
-        "price": 2572.5,
-        "change": -67.80000000000018,
-        "change_pct": -2.5678900124985864,
-        "is_up": false
+        "name": "Reliance",
+        "price": 1383.4,
+        "change": 0.8000000000001819,
+        "change_pct": 0.05786199913208317,
+        "is_up": true
       },
       {
         "name": "Wipro",
-        "price": 192.1,
-        "change": -4.439999999999998,
-        "change_pct": -2.2590821206879,
-        "is_up": false
+        "price": 193.56,
+        "change": 1.460000000000008,
+        "change_pct": 0.7600208224882915,
+        "is_up": true
+      },
+      {
+        "name": "Maruti",
+        "price": 13880.0,
+        "change": 115.0,
+        "change_pct": 0.8354522339266255,
+        "is_up": true
       }
     ],
     "currency": [
       {
         "name": "USD/INR",
-        "price": 92.99,
-        "change": 0.5549999999999926,
-        "change_pct": 0.6004219181046061,
-        "is_up": true
+        "price": 92.29,
+        "change": -0.6899999999999977,
+        "change_pct": -0.7420950742095049,
+        "is_up": false
       }
     ],
     "commodity": [
       {
         "name": "Gold (₹/10g)",
-        "price": 3668.5,
-        "change": 103.90000000000009,
-        "change_pct": 2.9147730460640773,
+        "price": 3682.2,
+        "change": 13.699999999999818,
+        "change_pct": 0.3734496388169502,
         "is_up": true
       }
     ]
@@ -95,33 +95,33 @@
       "color": "#dc2626",
       "items": [
         {
-          "title": "Iran reportedly used Starlink in military operations against U.S.",
-          "summary": "Sounds like SpaceX CEO Elon Musk was not happy when he found out....",
-          "link": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+          "title": "India’s Astrobase raises $75M to build SpaceX-style reusable rockets",
+          "summary": "The Bengaluru-based startup is targeting its first orbital launch in 2029 with a rocket powered by an engine using the same combustion cycle as SpaceX's Raptor....",
+          "link": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/",
           "source": "TechCrunch"
         },
         {
-          "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-          "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work....",
-          "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+          "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+          "summary": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin....",
+          "link": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
           "source": "TechCrunch"
         },
         {
-          "title": "Almost every great Black Friday deal is still available",
+          "title": "The best Cyber Monday deals we’ve found so far",
           "summary": "",
-          "link": "https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas",
+          "link": "https://www.theverge.com/gadgets/1046057/best-cyber-monday-deals-2026-tech-gadgets-gift-ideas",
           "source": "The Verge"
         },
         {
-          "title": "Govee’s smart outdoor lights are 30 percent off just in time for the holidays",
+          "title": "The best Cyber Monday deals you can already shop",
           "summary": "",
-          "link": "https://www.theverge.com/gadgets/1044073/govee-permanent-outdoor-lights-2-black-friday-2026-deal-sale",
+          "link": "https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas",
           "source": "The Verge"
         },
         {
-          "title": "2026 Kindle Paperwhite review: Page-turn buttons are back, for a price",
-          "summary": "Kindles are getting costlier faster than they're getting better....",
-          "link": "https://arstechnica.com/gadgets/2026/11/2026-kindle-paperwhite-review-page-turn-buttons-are-back-for-a-price/",
+          "title": "Review: VisionQuest is a satisfying end to WandaVision trilogy",
+          "summary": "Clever production design, wry humor, and stellar performances make this a worthy MCU addition....",
+          "link": "https://arstechnica.com/culture/2026/11/review-visionquest-is-a-satisfying-end-to-wandavision-trilogy/",
           "source": "Ars Technica"
         }
       ]
@@ -130,15 +130,15 @@
       "color": "#7c3aed",
       "items": [
         {
-          "title": "BSE, Hindustan Zinc among 5 stocks with revenue growth of up to 170% in 1 year. Check details",
-          "summary": "",
-          "link": "https://economictimes.indiatimes.com/markets/stocks/news/bse-hindustan-zinc-among-5-stocks-with-revenue-growth-of-up-to-170-in-1-year-check-details/slideshow/136262632.cms",
+          "title": "IPO lock-in expiry: 26 companies to see nearly 199 million shares unlock in Dec 2026",
+          "summary": "Nearly 199 million shares across 26 companies will become eligible for trading in December as pre-listing shareholder lock-in periods expire. Mahanadi Coalfields, NSE, Hero Motors ...",
+          "link": "https://economictimes.indiatimes.com/markets/ipos/fpos/ipo-lock-in-expiry-26-companies-to-see-nearly-199-million-shares-unlock-in-dec-2026/slideshow/136290310.cms",
           "source": "Economic Times Markets"
         },
         {
-          "title": "Options show scepticism in world’s best stock market this month",
-          "summary": "Indian equities have staged a strong recovery in November, recording their biggest monthly rally among major global markets. However, rising options activity and increased demand f...",
-          "link": "https://economictimes.indiatimes.com/markets/stocks/news/options-show-scepticism-in-worlds-best-stock-market-this-month/articleshow/136262387.cms",
+          "title": "Retail traders chase APL Apollo-Tata Steel swings with leverage",
+          "summary": "Retail traders sharply increased leveraged bets on APL Apollo Tubes and Tata Steel amid volatility triggered by a proposed stake sale deal. Margin-trading funding in APL Apollo sur...",
+          "link": "https://economictimes.indiatimes.com/markets/stocks/news/retail-traders-chase-apl-apollo-tata-steel-swings-with-leverage/articleshow/136288193.cms",
           "source": "Economic Times Markets"
         },
         {
@@ -154,9 +154,9 @@
           "source": "Moneycontrol Business"
         },
         {
-          "title": "Mega IPOs sell smaller equity stakes as Jio floats just 2.9% to public",
-          "summary": "India's largest public offerings are selling smaller equity stakes as regulations allow lower dilution, but investors face questions over valuations, liquidity and future share sal...",
-          "link": "https://www.business-standard.com/markets/ipo/markets-ipo-mega-ipos-smaller-equity-floats-jio-nse-sbi-funds-public-shareholding-126112900250_1.html",
+          "title": "New highs: Cupid, Meesho, Radico, MCX, Angel One among 16 Nifty 500 stocks",
+          "summary": "Cupid, Meesho, Radico Khaitan, Angel One hit all-time highs Shares price of Cupid, Meesho, Radico Khaitan, Angel One and Laurus Labs among the Nifty 500 index have hit their respec...",
+          "link": "https://www.business-standard.com/markets/news/new-highs-cupid-meesho-radico-mcx-angel-one-among-16-nifty-500-stocks-126113000607_1.html",
           "source": "Business Standard Markets"
         }
       ]
@@ -177,9 +177,9 @@
           "source": "Medical Design & Outsourcing"
         },
         {
-          "title": "UK hospital completes world-first implantation of new Medtronic pacemaker",
-          "summary": "Medtronic’s Restoria uses conduction system pacing to directly targets the heart’s natural electrical pathways versus non-selective stimulation as with traditional pacemakers. The ...",
-          "link": "https://www.medicaldevice-network.com/news/uk-hospital-completes-world-first-implantation-of-new-medtronic-pacemaker/",
+          "title": "Philips unveils SmartDiagnost fixed radiography unit",
+          "summary": "Philips has launched SmartDiagnost, a fixed digital radiography system designed to assist clinical staff during examinations and support equipment performance over time. The post P...",
+          "link": "https://www.medicaldevice-network.com/news/philips-smartdiagnost-fixed-radiography-unit/",
           "source": "Medical Device Network"
         }
       ]
@@ -188,21 +188,21 @@
       "color": "#ff6b00",
       "items": [
         {
-          "title": "Meet the women creators who are making finance, science and farming easier for millions to follow",
-          "summary": "From index funds to research papers to terrace gardens, 11 women creators explain finance, science and farming to millions on YouTube and Instagram....",
-          "link": "https://yourstory.com/2026/11/women-creators-making-finance-science-farming-easier",
+          "title": "The no-buy challenge: How to stop unnecessary spending",
+          "summary": "Learn how to try a no-buy challenge, identify spending triggers and build healthier money habits without feeling deprived....",
+          "link": "https://yourstory.com/2026/11/how-to-stop-unnecessary-spending",
           "source": "YourStory"
         },
         {
-          "title": "Masters’ Union hit by widespread job cuts, employees say",
-          "summary": "Masters’ Union layoffs are estimated to have affected over 350 employees, disproportionately impacting sales staff and including recent hires, according to sources....",
-          "link": "https://yourstory.com/2026/11/masters-union-hit-widespread-job-cuts-employees-say",
+          "title": "Automation, robots, AI: test your business creativity with Edition 260 of our weekly quiz!",
+          "summary": "Automation, robots, AI: test your business creativity with Edition 260 of our weekly quiz!...",
+          "link": "https://yourstory.com/2026/11/automation-robots-ai-business-creativity-entrepreneur-quiz",
           "source": "YourStory"
         },
         {
-          "title": "Flipkart’s Losing Its Edge, And Walmart’s Patience",
-          "summary": "Earlier this month, Kalyan Krishnamurthy flew from Bengaluru to Walmart&#8217;s headquarters in Bentonville in Arkansas for what should have been&#8230;...",
-          "link": "https://inc42.com/features/flipkarts-losing-its-edge-and-walmarts-patience/",
+          "title": "Ripik.ai Raises $14 Mn To Bring AI Intelligence To Factory Floors",
+          "summary": "Ripik.ai, a Delhi NCR-based physical AI startup, has raised $14 Mn (about ₹130 Cr) in Series B round led by&#8230;...",
+          "link": "https://inc42.com/buzz/ripik-ai-raises-14-mn-to-bring-ai-intelligence-to-factory-floors/",
           "source": "Inc42"
         }
       ]
