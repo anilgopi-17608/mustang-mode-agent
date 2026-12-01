@@ -1,92 +1,92 @@
 {
-  "last_updated": "Monday, November 30, 2026 at 03:55 PM IST",
-  "last_updated_iso": "2026-11-30T15:55:14.682303",
+  "last_updated": "Tuesday, December 01, 2026 at 11:27 PM IST",
+  "last_updated_iso": "2026-12-01T23:27:48.915341",
   "market": {
     "indices": [
       {
         "name": "Nifty 50",
-        "price": 26150.55,
-        "change": 543.3499999999985,
-        "change_pct": 2.121864163204093,
-        "is_up": true
+        "price": 25893.25,
+        "change": -257.2999999999993,
+        "change_pct": -0.9839181202689782,
+        "is_up": false
       },
       {
         "name": "Sensex",
-        "price": 85021.02,
-        "change": 1681.7600000000093,
-        "change_pct": 2.017968482081566,
-        "is_up": true
+        "price": 84483.08,
+        "change": -537.9400000000023,
+        "change_pct": -0.6327141217548347,
+        "is_up": false
       },
       {
         "name": "Bank Nifty",
-        "price": 64787.15,
-        "change": 1746.25,
-        "change_pct": 2.770027077659107,
-        "is_up": true
+        "price": 64168.05,
+        "change": -619.0999999999985,
+        "change_pct": -0.9555907305692541,
+        "is_up": false
       }
     ],
     "gainers": [
       {
-        "name": "ICICI Bank",
-        "price": 1685.1,
-        "change": 91.69999999999982,
-        "change_pct": 5.754989330990323,
+        "name": "Wipro",
+        "price": 195.68,
+        "change": 2.1200000000000045,
+        "change_pct": 1.0952676172762992,
         "is_up": true
       },
       {
-        "name": "Bharti Airtel",
-        "price": 2146.3,
-        "change": 78.40000000000009,
-        "change_pct": 3.7912858455437926,
+        "name": "TCS",
+        "price": 2625.1,
+        "change": 24.90000000000009,
+        "change_pct": 0.9576186447196405,
         "is_up": true
       },
       {
-        "name": "Sun Pharma",
-        "price": 1970.0,
-        "change": 70.09999999999991,
-        "change_pct": 3.689667877256693,
-        "is_up": true
+        "name": "Infosys",
+        "price": 1176.7,
+        "change": -7.7000000000000455,
+        "change_pct": -0.6501182033096965,
+        "is_up": false
       }
     ],
     "losers": [
       {
-        "name": "Reliance",
-        "price": 1383.4,
-        "change": 0.8000000000001819,
-        "change_pct": 0.05786199913208317,
-        "is_up": true
+        "name": "Sun Pharma",
+        "price": 1913.4,
+        "change": -56.59999999999991,
+        "change_pct": -2.873096446700503,
+        "is_up": false
       },
       {
-        "name": "Wipro",
-        "price": 193.56,
-        "change": 1.460000000000008,
-        "change_pct": 0.7600208224882915,
-        "is_up": true
+        "name": "ICICI Bank",
+        "price": 1646.0,
+        "change": -39.09999999999991,
+        "change_pct": -2.3203370719838534,
+        "is_up": false
       },
       {
-        "name": "Maruti",
-        "price": 13880.0,
-        "change": 115.0,
-        "change_pct": 0.8354522339266255,
-        "is_up": true
+        "name": "Bharti Airtel",
+        "price": 2097.4,
+        "change": -48.90000000000009,
+        "change_pct": -2.2783394679215436,
+        "is_up": false
       }
     ],
     "currency": [
       {
         "name": "USD/INR",
-        "price": 92.29,
-        "change": -0.6899999999999977,
-        "change_pct": -0.7420950742095049,
-        "is_up": false
+        "price": 92.49,
+        "change": 0.19999999999998863,
+        "change_pct": 0.2167082024054487,
+        "is_up": true
       }
     ],
     "commodity": [
       {
         "name": "Gold (₹/10g)",
-        "price": 3682.2,
-        "change": 13.699999999999818,
-        "change_pct": 0.3734496388169502,
-        "is_up": true
+        "price": 3627.8,
+        "change": -38.0,
+        "change_pct": -1.0366086529543346,
+        "is_up": false
       }
     ]
   },
@@ -95,33 +95,33 @@
       "color": "#dc2626",
       "items": [
         {
-          "title": "India’s Astrobase raises $75M to build SpaceX-style reusable rockets",
-          "summary": "The Bengaluru-based startup is targeting its first orbital launch in 2029 with a rocket powered by an engine using the same combustion cycle as SpaceX's Raptor....",
-          "link": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/",
+          "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+          "summary": "AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietar...",
+          "link": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
           "source": "TechCrunch"
         },
         {
-          "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
-          "summary": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin....",
-          "link": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+          "title": "US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court",
+          "summary": "Even after the judge called him out, the lawyer continued using AI to answer questions for the rest of the hearing....",
+          "link": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/",
           "source": "TechCrunch"
         },
         {
-          "title": "The best Cyber Monday deals we’ve found so far",
+          "title": "Muse Charm launches this week, and it’s going on sale today",
           "summary": "",
-          "link": "https://www.theverge.com/gadgets/1046057/best-cyber-monday-deals-2026-tech-gadgets-gift-ideas",
+          "link": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
           "source": "The Verge"
         },
         {
-          "title": "The best Cyber Monday deals you can already shop",
+          "title": "Xbox finds a way forward for its Blade game and Arkane",
           "summary": "",
-          "link": "https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas",
+          "link": "https://www.theverge.com/tech/1047869/xbox-arkane-lyon-blade-buyer-notepad",
           "source": "The Verge"
         },
         {
-          "title": "Review: VisionQuest is a satisfying end to WandaVision trilogy",
-          "summary": "Clever production design, wry humor, and stellar performances make this a worthy MCU addition....",
-          "link": "https://arstechnica.com/culture/2026/11/review-visionquest-is-a-satisfying-end-to-wandavision-trilogy/",
+          "title": "RFK Jr. announces MAHA mom will take over at FDA as acting commissioner",
+          "summary": "Sara Brenner has experience at the FDA but shares Kennedy's anti-vaccine views....",
+          "link": "https://arstechnica.com/health/2026/12/maha-mom-and-rfk-jr-ally-named-as-acting-fda-head-after-trumps-pick-flamed-out/",
           "source": "Ars Technica"
         }
       ]
@@ -130,15 +130,15 @@
       "color": "#7c3aed",
       "items": [
         {
-          "title": "IPO lock-in expiry: 26 companies to see nearly 199 million shares unlock in Dec 2026",
-          "summary": "Nearly 199 million shares across 26 companies will become eligible for trading in December as pre-listing shareholder lock-in periods expire. Mahanadi Coalfields, NSE, Hero Motors ...",
-          "link": "https://economictimes.indiatimes.com/markets/ipos/fpos/ipo-lock-in-expiry-26-companies-to-see-nearly-199-million-shares-unlock-in-dec-2026/slideshow/136290310.cms",
+          "title": "Market Trading Guide: Castrol India, Signature Global among 4 stocks to buy for Wednesday",
+          "summary": "Indian markets begin December cautiously ahead of the RBI policy decision. Market experts recommend four stocks—Signature Global, Castrol India, GE Shipping and Piramal Pharma—citi...",
+          "link": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-castrol-india-signature-global-among-4-stocks-to-buy-for-wednesday/slideshow/136339075.cms",
           "source": "Economic Times Markets"
         },
         {
-          "title": "Retail traders chase APL Apollo-Tata Steel swings with leverage",
-          "summary": "Retail traders sharply increased leveraged bets on APL Apollo Tubes and Tata Steel amid volatility triggered by a proposed stake sale deal. Margin-trading funding in APL Apollo sur...",
-          "link": "https://economictimes.indiatimes.com/markets/stocks/news/retail-traders-chase-apl-apollo-tata-steel-swings-with-leverage/articleshow/136288193.cms",
+          "title": "Singapore Airlines to inject up to $936 million into Air India to maintain stake",
+          "summary": "Singapore Airlines has approved a significant capital injection into Air India to maintain its stake in the airline. This capital infusion aims to support Air India's efforts in ra...",
+          "link": "https://economictimes.indiatimes.com/markets/companies/singapore-airlines-to-inject-up-to-936-million-into-air-india-to-maintain-stake/articleshow/136337669.cms",
           "source": "Economic Times Markets"
         },
         {
@@ -154,9 +154,9 @@
           "source": "Moneycontrol Business"
         },
         {
-          "title": "New highs: Cupid, Meesho, Radico, MCX, Angel One among 16 Nifty 500 stocks",
-          "summary": "Cupid, Meesho, Radico Khaitan, Angel One hit all-time highs Shares price of Cupid, Meesho, Radico Khaitan, Angel One and Laurus Labs among the Nifty 500 index have hit their respec...",
-          "link": "https://www.business-standard.com/markets/news/new-highs-cupid-meesho-radico-mcx-angel-one-among-16-nifty-500-stocks-126113000607_1.html",
+          "title": "MTAR Technologies zooms 20%; Travelstack Tech IPO priced at ₹166-175/share",
+          "summary": "Santosh Kumar Shukla on Tuesday took charge as executive director of the Sebi in Mumbai...",
+          "link": "https://www.business-standard.com/markets/news/mtar-technologies-zooms-20-travelstack-tech-ipo-priced-at-166-175-share-126120101417_1.html",
           "source": "Business Standard Markets"
         }
       ]
@@ -177,9 +177,9 @@
           "source": "Medical Design & Outsourcing"
         },
         {
-          "title": "Philips unveils SmartDiagnost fixed radiography unit",
-          "summary": "Philips has launched SmartDiagnost, a fixed digital radiography system designed to assist clinical staff during examinations and support equipment performance over time. The post P...",
-          "link": "https://www.medicaldevice-network.com/news/philips-smartdiagnost-fixed-radiography-unit/",
+          "title": "Podcast: Ideating on the existing SoC for neuroendovascular procedures",
+          "summary": "Dr Gal Yaniv co-founded Sightendo in order to aid clinicians in addressing unexpected complications during neuroendovascular procedures. The post Podcast: Ideating on the existing ...",
+          "link": "https://www.medicaldevice-network.com/comment/podcast-ideating-on-the-existing-soc-for-neuroendovascular-procedures/",
           "source": "Medical Device Network"
         }
       ]
@@ -188,21 +188,21 @@
       "color": "#ff6b00",
       "items": [
         {
-          "title": "The no-buy challenge: How to stop unnecessary spending",
-          "summary": "Learn how to try a no-buy challenge, identify spending triggers and build healthier money habits without feeling deprived....",
-          "link": "https://yourstory.com/2026/11/how-to-stop-unnecessary-spending",
+          "title": "When should startups buy health insurance for employees? A founder's guide",
+          "summary": "From minimum team size and family coverage to waiting periods and onboarding new hires, here's what founders should check before choosing a group health insurance plan. A startup c...",
+          "link": "https://yourstory.com/2026/11/when-should-startups-buy-health-insurance-employees-founders-guide",
           "source": "YourStory"
         },
         {
-          "title": "Automation, robots, AI: test your business creativity with Edition 260 of our weekly quiz!",
-          "summary": "Automation, robots, AI: test your business creativity with Edition 260 of our weekly quiz!...",
-          "link": "https://yourstory.com/2026/11/automation-robots-ai-business-creativity-entrepreneur-quiz",
+          "title": "HireForCare: How two fathers built a special-needs care startup",
+          "summary": "Founded by Rajat Vij and Ram Niwas, HireForCare connects families with specialised caregivers and therapists. After appearing on Shark Tank India Season 4, the startup expanded its...",
+          "link": "https://yourstory.com/2026/12/hireforcare-how-two-fathers-built-a-special-needs-care-startup",
           "source": "YourStory"
         },
         {
-          "title": "Ripik.ai Raises $14 Mn To Bring AI Intelligence To Factory Floors",
-          "summary": "Ripik.ai, a Delhi NCR-based physical AI startup, has raised $14 Mn (about ₹130 Cr) in Series B round led by&#8230;...",
-          "link": "https://inc42.com/buzz/ripik-ai-raises-14-mn-to-bring-ai-intelligence-to-factory-floors/",
+          "title": "Allahabad HC Seeks Google, Meta Response Over PIL On Obscene Songs",
+          "summary": "The Allahabad High Court (HC) has sought responses from Google, Meta and four music streaming platforms over a public interest&#8230;...",
+          "link": "https://inc42.com/buzz/allahabad-hc-seeks-google-meta-response-over-pil-on-obscene-songs/",
           "source": "Inc42"
         }
       ]
@@ -211,15 +211,15 @@
       "color": "#0891b2",
       "items": [
         {
-          "title": "Material selection and custom converting for immersion cooled data centers",
-          "summary": "Sponsored by CS Hyde. Air has done the majority of cooling work in data centers for decades. However, with single chips now drawing over 1,000 watts and rack power requirements rea...",
-          "link": "https://www.designworldonline.com/material-selection-and-custom-converting-for-immersion-cooled-data-centers/",
+          "title": "The Component Selection Mistakes Behind PCB Failures",
+          "summary": "By Alexsander Tamari, Technical Marketing Engineer, Altium You spend a month perfecting a schematic. The simulation is flawless. The boards arrive from the fab house, you power one...",
+          "link": "https://www.designworldonline.com/the-component-selection-mistakes-behind-pcb-failures/",
           "source": "Design World"
         },
         {
-          "title": "Altech adds LED tower lights for industrial machinery",
-          "summary": "Altech Corporation has introduced two families of LED tower lights for industrial machinery. Both series use LED technology and are intended for signaling in automation and process...",
-          "link": "https://www.designworldonline.com/altech-adds-led-tower-lights-for-industrial-machinery/",
+          "title": "Solve tough transportation connectivity challenges",
+          "summary": "Selecting the Right Interconnect Solution for Harsh Environments In commercial vehicles, off-road machinery, industrial equipment, and other rugged applications, electrical connect...",
+          "link": "https://www.designworldonline.com/solve-tough-transportation-connectivity-challenges/",
           "source": "Design World"
         }
       ]
@@ -228,11 +228,11 @@
       "color": "#ff0000",
       "items": [
         {
-          "title": "Welcome to MKBHQ! The Ultimate Video Studio Tour",
-          "summary": "Welcome to MKBHQ!\n\nFor the desk mat and hiring forms soon: http://twitter.com/MKBHD\n\nLearn more about Synology at https://sy.to/lcpkt\nGet connected with AT&T Business Internet for ...",
-          "link": "https://www.youtube.com/watch?v=ZvqYNSnsIDY",
+          "title": "YouTube Recap 2026 #YouTubePartner",
+          "summary": "I hope they do this every year #YouTubeRecap...",
+          "link": "https://www.youtube.com/shorts/0PFOp-3L1mE",
           "source": "MKBHD",
-          "thumbnail": "https://i3.ytimg.com/vi/ZvqYNSnsIDY/hqdefault.jpg"
+          "thumbnail": "https://i1.ytimg.com/vi/0PFOp-3L1mE/hqdefault.jpg"
         },
         {
           "title": "DeepMind’s New AI Just Changed The AI Race",
